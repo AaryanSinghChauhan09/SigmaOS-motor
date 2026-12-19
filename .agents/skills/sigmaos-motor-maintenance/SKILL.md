@@ -1,6 +1,6 @@
 ---
 name: sigmaos-motor-maintenance
-description: Maintain SigmaOS-motor (system): SigmaOS integration for Motor theme: package management, config deployment, and CLI helpers.
+description: "Maintain SigmaOS-motor (system): SigmaOS integration for Motor theme: package management, config deployment, and CLI helpers."
 ---
 
 # SigmaOS-motor Maintenance & Parity Skill
