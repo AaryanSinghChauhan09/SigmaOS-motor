@@ -4,7 +4,7 @@ SigmaOS integration for Motor theme: package management, config deployment, and 
 
 ## Overview
 
-`SigmaOS-motor` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-motor` — SigmaOS integration for Motor theme: package management, config deployment, and CLI helpers. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, and SigmaOS identity only.
 
