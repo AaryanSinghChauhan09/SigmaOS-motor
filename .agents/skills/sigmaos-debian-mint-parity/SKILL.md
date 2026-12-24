@@ -1,6 +1,6 @@
 ---
 name: sigmaos-debian-mint-parity
-description: Debian trixie and Linux Mint parity rules for SigmaOS-motor (system, Rust).
+description: Debian trixie and Linux Mint parity rules for SigmaOS-motor (system, Shell).
 ---
 
 # SigmaOS-motor — Debian & Linux Mint Parity Skill
